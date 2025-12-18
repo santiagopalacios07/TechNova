@@ -1,0 +1,155 @@
+﻿@model TechNova.Models.Venta
+
+@{
+    ViewData["Title"] = "Registrar Venta";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold">Registrar Venta</h2>
+        <a asp-action="Index" class="btn btn-secondary shadow-sm">
+            <i class="bi bi-arrow-left"></i> Volver
+        </a>
+    </div>
+
+    <form asp-action="Create" method="post">
+
+        <!-- ALERTA PARA ERRORES -->
+        <div asp-validation-summary="All" class="alert alert-danger"></div>
+
+        <!-- Cliente -->
+        <div class="form-group mb-3">
+            <label class="form-label">Cliente</label>
+            <select name="ClienteId" class="form-select shadow-sm" required>
+                <option value="">Seleccione un cliente</option>
+                @foreach (var cliente in ViewBag.Clientes)
+                {
+                    <option value="@cliente.Value">@cliente.Text</option>
+                }
+            </select>
+        </div>
+
+        <!-- Tabla de productos -->
+        <h4>Productos</h4>
+        <div class="table-responsive shadow-sm rounded mb-3">
+            <table class="table table-bordered table-hover align-middle" id="tablaProductos">
+                <thead class="table-primary text-center">
+                    <tr>
+                        <th>Producto</th>
+                        <th>Precio</th>
+                        <th>Cantidad</th>
+                        <th>Subtotal</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <button type="button" class="btn btn-secondary mb-3" onclick="agregarProducto()">
+            <i class="bi bi-plus-circle"></i> Agregar Producto
+        </button>
+
+        <!-- Total -->
+        <div class="form-group mb-3">
+            <label class="form-label">Total</label>
+            <input type="text" id="totalVenta" class="form-control shadow-sm" readonly />
+        </div>
+
+        <button type="submit" class="btn btn-primary shadow-sm">
+            <i class="bi bi-check-circle"></i> Guardar Venta
+        </button>
+    </form>
+</div>
+
+@section Scripts {
+    <script>
+        var productos = @Html.Raw(Newtonsoft.Json.JsonConvert.SerializeObject(ViewBag.Productos));
+
+        // 🔥 NUEVA FUNCIONALIDAD: Leer productos con error para repoblarlos
+        var detallesEnError = @Html.Raw(Newtonsoft.Json.JsonConvert.SerializeObject(ViewBag.DetallesEnError ?? new List<object>()));
+
+        // 🔥 AL CARGAR LA PÁGINA: Si hay productos en error, repoblarlos automáticamente
+        window.addEventListener('DOMContentLoaded', function() {
+            if (detallesEnError && detallesEnError.length > 0) {
+                detallesEnError.forEach(detalle => {
+                    agregarProductoConDatos(detalle.ProductoId, detalle.Cantidad);
+                });
+            }
+        });
+
+        function agregarProducto() {
+            agregarProductoConDatos(null, 1);
+        }
+
+        // 🔥 FUNCIÓN MEJORADA: Puede recibir datos para repoblar
+        function agregarProductoConDatos(productoIdSeleccionado, cantidadSeleccionada) {
+            var tabla = document.getElementById("tablaProductos").getElementsByTagName('tbody')[0];
+            var fila = tabla.insertRow();
+
+            var celdaProducto = fila.insertCell(0);
+            var selectHtml = "<select name='ProductoId[]' class='form-select shadow-sm' onchange='actualizarPrecio(this)' required>";
+            selectHtml += "<option value=''>Seleccione...</option>";
+
+            productos.forEach(p => {
+                var selected = (productoIdSeleccionado && (p.id ?? p.Id) == productoIdSeleccionado) ? "selected" : "";
+                selectHtml += `<option value='${p.id ?? p.Id}' data-precio='${p.precio ?? p.Precio}' ${selected}>
+                                ${p.nombre ?? p.Nombre}
+                              </option>`;
+            });
+
+            selectHtml += "</select>";
+            celdaProducto.innerHTML = selectHtml;
+
+            var celdaPrecio = fila.insertCell(1);
+            celdaPrecio.innerHTML = "<input type='text' class='form-control precio' readonly />";
+
+            var celdaCantidad = fila.insertCell(2);
+            celdaCantidad.innerHTML =
+                `<input type='number' name='Cantidad[]' min='1' class='form-control' value='${cantidadSeleccionada}' oninput='actualizarSubtotal(this)' required />`;
+
+            var celdaSubtotal = fila.insertCell(3);
+            celdaSubtotal.innerHTML = "<input type='text' class='form-control subtotal' readonly />";
+
+            var celdaEliminar = fila.insertCell(4);
+            celdaEliminar.innerHTML =
+                "<button type='button' class='btn btn-danger' onclick='eliminarFila(this)'><i class='bi bi-trash'></i></button>";
+
+            // 🔥 Si hay producto seleccionado, actualizar precio y subtotal automáticamente
+            if (productoIdSeleccionado) {
+                var select = fila.querySelector("select[name='ProductoId[]']");
+                actualizarPrecio(select);
+            }
+        }
+
+        function actualizarPrecio(select) {
+            var precio = select.options[select.selectedIndex].dataset.precio;
+            var fila = select.closest("tr");
+            fila.querySelector(".precio").value = precio;
+            actualizarSubtotal(fila.querySelector("input[name='Cantidad[]']"));
+        }
+
+        function actualizarSubtotal(input) {
+            var fila = input.closest("tr");
+            var precio = parseFloat(fila.querySelector(".precio").value);
+            var cantidad = parseInt(input.value);
+            fila.querySelector(".subtotal").value = (precio * cantidad).toFixed(2);
+            calcularTotal();
+        }
+
+        function eliminarFila(btn) {
+            btn.closest("tr").remove();
+            calcularTotal();
+        }
+
+        function calcularTotal() {
+            var subtotales = document.querySelectorAll(".subtotal");
+            var total = 0;
+            subtotales.forEach(s => {
+                var val = parseFloat(s.value);
+                if (!isNaN(val)) total += val;
+            });
+            document.getElementById("totalVenta").value = total.toFixed(2);
+        }
+    </script>
+}

@@ -1,0 +1,429 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Migrations\\20251218061059_ConfigurarEmailUnicoEnClientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TechNova\\Migrations\\20251218061059_ConfigurarEmailUnicoEnClientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\views\\ventas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\views\\ventas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\views\\ventas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\views\\ventas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\migrations\\20251217140219_initial3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\migrations\\20251217140219_initial3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\views\\ventas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\views\\ventas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\views\\ventas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\views\\ventas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\views\\ventas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\views\\ventas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\views\\clientes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\views\\clientes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\views\\productoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\views\\productoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\views\\productoes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\views\\productoes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\controllers\\productoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\controllers\\productoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\migrations\\20251206070300_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\migrations\\20251206070300_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\migrations\\20251209194640_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\migrations\\20251209194640_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|e:\\users\\usuario\\downloads\\technova\\technova\\technova\\migrations\\20251216200029_initial2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC404C84-3D0A-4738-B534-3820EA5D23C0}|TechNova\\TechNova.csproj|solutionrelative:technova\\migrations\\20251216200029_initial2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251218061059_ConfigurarEmailUnicoEnClientes.cs",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Migrations\\20251218061059_ConfigurarEmailUnicoEnClientes.cs",
+              "RelativeDocumentMoniker": "TechNova\\Migrations\\20251218061059_ConfigurarEmailUnicoEnClientes.cs",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Migrations\\20251218061059_ConfigurarEmailUnicoEnClientes.cs",
+              "RelativeToolTip": "TechNova\\Migrations\\20251218061059_ConfigurarEmailUnicoEnClientes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T06:11:07.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251217140219_Initial3.cs",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Migrations\\20251217140219_Initial3.cs",
+              "RelativeDocumentMoniker": "TechNova\\Migrations\\20251217140219_Initial3.cs",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Migrations\\20251217140219_Initial3.cs",
+              "RelativeToolTip": "TechNova\\Migrations\\20251217140219_Initial3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:02:34.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Ventas\\Create.cshtml",
+              "RelativeDocumentMoniker": "TechNova\\Views\\Ventas\\Create.cshtml",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Ventas\\Create.cshtml",
+              "RelativeToolTip": "TechNova\\Views\\Ventas\\Create.cshtml",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAwJoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T14:25:43.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VentasController.cs",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Controllers\\VentasController.cs",
+              "RelativeDocumentMoniker": "TechNova\\Controllers\\VentasController.cs",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Controllers\\VentasController.cs",
+              "RelativeToolTip": "TechNova\\Controllers\\VentasController.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAAA8wAwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T07:17:46.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\appsettings.json",
+              "RelativeDocumentMoniker": "TechNova\\appsettings.json",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\appsettings.json",
+              "RelativeToolTip": "TechNova\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-06T06:05:45.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Models\\Venta.cs",
+              "RelativeDocumentMoniker": "TechNova\\Models\\Venta.cs",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Models\\Venta.cs",
+              "RelativeToolTip": "TechNova\\Models\\Venta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:26:12.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "TechNova\\Models\\Cliente.cs",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Models\\Cliente.cs",
+              "RelativeToolTip": "TechNova\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:19:55.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "TechNova\\Controllers\\ClientesController.cs",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "TechNova\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAAwK8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T07:12:30.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "TechNova\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "TechNova\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:30:03.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Ventas\\Index.cshtml",
+              "RelativeDocumentMoniker": "TechNova\\Views\\Ventas\\Index.cshtml",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Ventas\\Index.cshtml",
+              "RelativeToolTip": "TechNova\\Views\\Ventas\\Index.cshtml",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAwFkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T14:03:20.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Productoes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TechNova\\Views\\Productoes\\Delete.cshtml",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Productoes\\Delete.cshtml",
+              "RelativeToolTip": "TechNova\\Views\\Productoes\\Delete.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T14:06:41.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Ventas\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TechNova\\Views\\Ventas\\Delete.cshtml",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Ventas\\Delete.cshtml",
+              "RelativeToolTip": "TechNova\\Views\\Ventas\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T14:07:35.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TechNova\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TechNova\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAFQAAAAAAAAAAAAAAF0AAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T14:38:43.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20251216200029_Initial2.cs",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Migrations\\20251216200029_Initial2.cs",
+              "RelativeDocumentMoniker": "TechNova\\Migrations\\20251216200029_Initial2.cs",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Migrations\\20251216200029_Initial2.cs",
+              "RelativeToolTip": "TechNova\\Migrations\\20251216200029_Initial2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T20:00:29.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20251209194640_Initial.cs",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Migrations\\20251209194640_Initial.cs",
+              "RelativeDocumentMoniker": "TechNova\\Migrations\\20251209194640_Initial.cs",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Migrations\\20251209194640_Initial.cs",
+              "RelativeToolTip": "TechNova\\Migrations\\20251209194640_Initial.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T19:46:40.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Ventas\\Details.cshtml",
+              "RelativeDocumentMoniker": "TechNova\\Views\\Ventas\\Details.cshtml",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Ventas\\Details.cshtml",
+              "RelativeToolTip": "TechNova\\Views\\Ventas\\Details.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAowDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T14:33:12.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Clientes\\Index.cshtml",
+              "RelativeDocumentMoniker": "TechNova\\Views\\Clientes\\Index.cshtml",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Clientes\\Index.cshtml",
+              "RelativeToolTip": "TechNova\\Views\\Clientes\\Index.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAowEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T14:40:00.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Ventas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TechNova\\Views\\Ventas\\Edit.cshtml",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Ventas\\Edit.cshtml",
+              "RelativeToolTip": "TechNova\\Views\\Ventas\\Edit.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T15:04:19.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Clientes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TechNova\\Views\\Clientes\\Delete.cshtml",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Clientes\\Delete.cshtml",
+              "RelativeToolTip": "TechNova\\Views\\Clientes\\Delete.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T14:05:56.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Productoes\\Index.cshtml",
+              "RelativeDocumentMoniker": "TechNova\\Views\\Productoes\\Index.cshtml",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Views\\Productoes\\Index.cshtml",
+              "RelativeToolTip": "TechNova\\Views\\Productoes\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T14:00:16.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DetalleVenta.cs",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Models\\DetalleVenta.cs",
+              "RelativeDocumentMoniker": "TechNova\\Models\\DetalleVenta.cs",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Models\\DetalleVenta.cs",
+              "RelativeToolTip": "TechNova\\Models\\DetalleVenta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:27:39.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductoesController.cs",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Controllers\\ProductoesController.cs",
+              "RelativeDocumentMoniker": "TechNova\\Controllers\\ProductoesController.cs",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Controllers\\ProductoesController.cs",
+              "RelativeToolTip": "TechNova\\Controllers\\ProductoesController.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAA7wKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T07:14:54.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20251206070300_Inicial.cs",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Migrations\\20251206070300_Inicial.cs",
+              "RelativeDocumentMoniker": "TechNova\\Migrations\\20251206070300_Inicial.cs",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Migrations\\20251206070300_Inicial.cs",
+              "RelativeToolTip": "TechNova\\Migrations\\20251206070300_Inicial.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T07:03:14.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Program.cs",
+              "RelativeDocumentMoniker": "TechNova\\Program.cs",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Program.cs",
+              "RelativeToolTip": "TechNova\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:32:14.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "TechNova\\Models\\Producto.cs",
+              "ToolTip": "E:\\Users\\USUARIO\\Downloads\\TechNova\\TechNova\\TechNova\\Models\\Producto.cs",
+              "RelativeToolTip": "TechNova\\Models\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:23:30.584Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

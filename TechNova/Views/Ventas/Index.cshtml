@@ -1,0 +1,90 @@
+﻿@model IEnumerable<TechNova.Models.Venta>
+@{
+    ViewData["Title"] = "Ventas";
+}
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold">Gestión de Ventas</h2>
+        <a asp-action="Create" class="btn btn-primary shadow-sm">
+            <i class="bi bi-plus-circle"></i> Nueva Venta
+        </a>
+    </div>
+
+    @* Mostrar mensaje de error si existe *@
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            @TempData["Error"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    @* Mostrar mensaje de éxito si existe *@
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            @TempData["Success"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    <!-- Buscador -->
+    <form method="get" class="mb-3">
+        <div class="input-group shadow-sm">
+            <input type="text" name="buscar" class="form-control" placeholder="Buscar por cliente o fecha..." />
+            <button class="btn btn-outline-primary" type="submit">
+                <i class="bi bi-search"></i> Buscar
+            </button>
+        </div>
+    </form>
+
+    <!-- Tabla profesional -->
+    <div class="table-responsive shadow-sm rounded">
+        <table class="table table-hover table-bordered align-middle">
+            <thead class="table-primary text-center">
+                <tr>
+                    <th>Cliente</th>
+                    <th>Fecha</th>
+                    <th>Total</th>
+                    <th style="width: 180px;">Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.Cliente.NombreCompleto</td>
+                        <td>@item.Fecha.ToString("dd/MM/yyyy")</td>
+                        <td>$@item.Total.ToString("N2")</td>
+                        <td class="text-center">
+                            <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info text-white me-1" title="Ver detalles">
+                                <i class="bi bi-eye"></i>
+                            </a>
+
+                            @* Botón editar SIEMPRE deshabilitado (ventas no son editables) *@
+                            <button class="btn btn-sm btn-secondary me-1" disabled
+                                    title="Las ventas finalizadas no pueden ser modificadas">
+                                <i class="bi bi-pencil-square"></i>
+                            </button>
+
+                            @* Botón eliminar bloqueado si la venta tiene cliente *@
+                            @if (item.ClienteId != null)
+                            {
+                                <button class="btn btn-sm btn-secondary" disabled
+                                        title="No se puede eliminar una venta asociada a un cliente">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            }
+                            else
+                            {
+                                <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger" title="Eliminar venta">
+                                    <i class="bi bi-trash"></i>
+                                </a>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

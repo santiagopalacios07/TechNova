@@ -1,0 +1,49 @@
+﻿@model TechNova.Models.Venta
+
+@{
+    ViewData["Title"] = "Detalle de Venta";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold">Detalle de Venta</h2>
+        <a asp-action="Index" class="btn btn-secondary shadow-sm">
+            <i class="bi bi-arrow-left"></i> Volver
+        </a>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <div class="row">
+                <div class="col-sm-4"><strong>Cliente:</strong> @Model.Cliente.NombreCompleto</div>
+                <div class="col-sm-4"><strong>Fecha:</strong> @Model.Fecha.ToString("dd/MM/yyyy HH:mm")</div>
+                <div class="col-sm-4"><strong>Total:</strong> $@Model.Total</div>
+            </div>
+        </div>
+    </div>
+
+    <h4>Productos Comprados</h4>
+    <div class="table-responsive shadow-sm rounded">
+        <table class="table table-bordered table-hover align-middle">
+            <thead class="table-primary text-center">
+                <tr>
+                    <th>Producto</th>
+                    <th>Precio Unitario</th>
+                    <th>Cantidad</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var d in Model.Detalles)
+                {
+                    <tr>
+                        <td>@d.Producto.Nombre</td>
+                        <td>$@d.PrecioUnitario</td>
+                        <td>@d.Cantidad</td>
+                        <td>$@d.Subtotal</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

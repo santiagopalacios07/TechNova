@@ -1,0 +1,27 @@
+﻿@model TechNova.Models.Venta
+
+@{
+    ViewData["Title"] = "Eliminar Venta";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold">Eliminar Venta</h2>
+        <a asp-action="Index" class="btn btn-secondary shadow-sm">
+            <i class="bi bi-arrow-left"></i> Volver
+        </a>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <p>¿Está seguro de eliminar la venta de <strong>@Model.Cliente.NombreCompleto</strong> realizada el <strong>@Model.Fecha.ToString("dd/MM/yyyy HH:mm")</strong> con total <strong>$@Model.Total</strong>?</p>
+        </div>
+    </div>
+
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger shadow-sm" onclick="return confirm('¿Seguro que desea eliminar esta venta?');">
+            <i class="bi bi-trash"></i> Eliminar
+        </button>
+    </form>
+</div>
